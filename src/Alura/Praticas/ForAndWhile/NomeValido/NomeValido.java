@@ -7,6 +7,8 @@ public class NomeValido {
 
         Scanner sc = new Scanner(System.in);
         String nome;
+
+
         do {
             System.out.println("Digite seu nome");
             nome = sc.nextLine();
